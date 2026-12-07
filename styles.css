@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base del cuerpo */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #faf7f2;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.foto-producto  {
+  margin: 20px 0;
+  text-align: center;
+}
+.foto-producto img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+.foto-producto figcaption {
+  font-size: 0.9rem;
+  color: #504f4f;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+
+
+header {
+  background-color: #ffffff;
+  padding: 15px 30px;
+  border-bottom: 2px solid #e0d7ce;
+}
+
+header nav ul {
+  list-style: none; /* Quita las viñetas */
+}
+
+header nav ul li {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+header a {
+  text-decoration: none;
+  color: #7b4b28;
+  font-weight: bold;
+}
+
+header a:hover {
+  color: #c97a3e; /* Efecto al pasar el cursor */
+}
+
+/* Control del tamaño de los íconos de redes */
+header img,
+footer img {
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+}
+
+main {
+  padding: 30px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h1, h2, h3 {
+  color: #5c3519;
+  margin-bottom: 12px;
+}
+
+/* Tarjetas de ofertas o productos */
+.card-producto {
+  background-color: #ffffff;
+  border: 1px solid #e0d7ce;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+footer {
+  background-color: #5c3519;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+/* Estilos para el formulario de contacto */
+.formulario-contacto {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e0d7ce;
+  max-width: 500px;
+  margin: 20px 0;
+}
+
+.formulario-contacto label {
+  display: block;
+  font-weight: 600;
+  color: #5c3519;
+  margin-bottom: 6px;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #d4c5b9;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background-color: #faf7f2;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+  outline: none;
+  border-color: #7b4b28;
+}
+
+.formulario-contacto button {
+  background-color: #7b4b28;
+  color: #ffffff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.formulario-contacto button:hover {
+  background-color: #c97a3e;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+p {
+  font-size: 1rem;
+}
+
+
