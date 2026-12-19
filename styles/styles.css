@@ -1,9 +1,10 @@
+/*======RESET=====*/
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
+/*=====ESTILOS GENERALES=====*/
 body {
   font-family: 'Montserrat', sans-serif;
   background-color: #faf7f2;
@@ -11,7 +12,7 @@ body {
   line-height: 1.6;
 }
 
-
+/*====== ENCABEZADO Y NAVEGACION======*/
 .header-principal {
   background-color: #ffffff;
   padding: 15px 30px;
